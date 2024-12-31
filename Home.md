@@ -1,4 +1,4 @@
-# Dataset-of-Communication-Latency-in-U-Space-system - IN PROGRESS
+# Dataset of Communication Latency in U-Space system - IN PROGRESS
 
 This dataset is the result of experiment in U-Space communication comparing push-pull protocol that represented by the REST-API (Representational State Transfer - Application Program Interface) and publisher-subscriber protocol that represented by AMQP (Advanced Message Queuing Protocol).
 
